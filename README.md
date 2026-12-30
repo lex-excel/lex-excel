@@ -1,16 +1,23 @@
-## Hi there 👋
+# Lex Excel · Data × AI
 
-<!--
-**lex-excel/lex-excel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Systems & business analysis · Practical automation · Local-first AI**
 
-Here are some ideas to get you started:
+I build tools that turn complex data and manual workflows into transparent, repeatable processes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Я создаю инструменты, которые помогают превращать сложные данные и ручные операции в понятные, управляемые процессы.
+
+## 🧠 Featured project — AI-Hub
+
+[![AI-Hub — live orchestration dashboard](https://raw.githubusercontent.com/lex-excel/ai-hub/v1.1.0/docs/images/coordination-demo.png)](https://github.com/lex-excel/ai-hub)
+
+**AI-Hub** connects tasks, plans, knowledge and interchangeable AI agents in one local workspace — with evidence-based acceptance, budget controls and live coordination.
+
+[Explore AI-Hub →](https://github.com/lex-excel/ai-hub) · [Latest stable release →](https://github.com/lex-excel/ai-hub/releases/latest)
+
+## What I work with
+
+| Data & analytics | Automation | AI systems |
+| --- | --- | --- |
+| Excel · Power Query · SQL Server | Python · PowerShell · reporting workflows | Local-first orchestration · context management · agent workflows |
+
+**My approach:** start with a real problem, make the process observable, and verify the result.
